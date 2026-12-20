@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci && pip install -r requirements.txt",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{server/**,src/data/matrix.json}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api", "destination": "/api/index?ors_path=/api" },
+    { "source": "/api/(.*)", "destination": "/api/index?ors_path=/api/$1" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "crons": [
+    { "path": "/api/cron/ops", "schedule": "0 2 * * *" }
+  ]
+}

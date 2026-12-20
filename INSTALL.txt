@@ -1,0 +1,48 @@
+Operational Readiness — cPanel install
+======================================
+
+Sign in (hardcoded administrator)
+  Username: Admin
+  Password: KCC-Admin-2026
+
+There is no public sign-up. Only Admin can add users. Each new user gets a
+generated password that you can edit before saving.
+
+This app is Python (Flask) + a built React UI. cPanel must have
+"Setup Python App" (Passenger). PHP-only hosting cannot run it.
+
+
+1. In cPanel open Setup Python App
+   - Python version: 3.10 or newer
+   - Application root:  ors   (or any folder you prefer)
+   - Application URL:   /     (or a subdomain pointed at this app)
+   - Application startup file: passenger_wsgi.py
+   - Application Entry point:  application
+   Create the application. Copy the virtualenv "source .../activate" command.
+
+2. Upload Operational-Readiness-cPanel.zip into the application root
+   (File Manager or FTP) and extract it there. You should see:
+     passenger_wsgi.py
+     server/
+     dist/
+     src/data/matrix.json
+     requirements.txt
+     INSTALL.txt
+
+3. Open Terminal in cPanel (or SSH), activate the app virtualenv, then:
+     pip install -r requirements.txt
+
+4. Make data writable:
+     mkdir -p data/files data/backups
+     chmod -R u+rwX data
+
+5. Restart the Python application in Setup Python App.
+
+6. Open the site URL and sign in as Admin / KCC-Admin-2026
+
+First load creates the SQLite database and seeds the registers. That can take
+a minute. Documents you upload are stored in data/files/.
+
+If the page is blank, confirm dist/index.html exists and the Python app was
+restarted. If /api calls fail, the Application URL must match the site path
+(use a subdomain, or set Application URL to /).

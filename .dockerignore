@@ -1,0 +1,13 @@
+.git
+.github
+.cursor
+node_modules
+dist
+deploy
+data
+tmp
+__pycache__
+*.pyc
+*.sqlite
+*.local
+_ref_bms.png
