@@ -35,7 +35,7 @@ DEFAULTS = {
         "tls": True,
         "user": "",
         "password": "",
-        "from_addr": "ors@kcc.local",
+        "from_addr": "ors@apex.local",
         "to": "",
     },
     "notify": {
@@ -331,7 +331,7 @@ def deliver_mail(con: sqlite3.Connection, mail_id: int, settings: dict | None = 
     try:
         msg = EmailMessage()
         msg["Subject"] = rec["subject"]
-        msg["From"] = smtp.get("from_addr") or "ors@kcc.local"
+        msg["From"] = smtp.get("from_addr") or "ors@apex.local"
         msg["To"] = rec["to_email"]
         msg.set_content(rec["body"])
         with smtplib.SMTP(smtp["host"], int(smtp.get("port") or 587), timeout=12) as server:

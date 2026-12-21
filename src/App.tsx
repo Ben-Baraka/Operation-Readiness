@@ -271,7 +271,7 @@ export default function App() {
     return (
       <div className="auth">
         <div className="auth-card">
-          <p className="eyebrow">Kamoto Copper Company</p>
+          <p className="eyebrow">Apex Industrial</p>
           <h1>Operational Readiness</h1>
           <p className="lede">Loading workspace…</p>
         </div>
@@ -954,18 +954,18 @@ function Projects({
         <form className="detail" onSubmit={create}>
           <p className="eyebrow">New project</p>
           <h2>Add a project</h2>
-          <p className="lede">Name the plant, then choose starting data. Empty is a blank register. Template copies readiness gates at 0%. Demo copies the KCC example — only use that if you want sample rows, not a live second plant.</p>
+          <p className="lede">Name the plant, then choose starting data. Empty is a blank register. Template copies readiness gates at 0%. Demo copies the Apex example — only use that if you want sample rows, not a live second plant.</p>
           <div className="form-grid">
-            <label className="field"><span>Name</span><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} required placeholder="KCC Concentrator" /></label>
-            <label className="field"><span>Code</span><input value={form.code} onChange={(e) => setForm({ ...form, code: e.target.value.toUpperCase() })} placeholder="KCC" /></label>
-            <label className="field"><span>Site</span><input value={form.site} onChange={(e) => setForm({ ...form, site: e.target.value })} placeholder="Kamoto Copper Company" /></label>
+            <label className="field"><span>Name</span><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} required placeholder="Apex Concentrator" /></label>
+            <label className="field"><span>Code</span><input value={form.code} onChange={(e) => setForm({ ...form, code: e.target.value.toUpperCase() })} placeholder="APEX" /></label>
+            <label className="field"><span>Site</span><input value={form.site} onChange={(e) => setForm({ ...form, site: e.target.value })} placeholder="Apex Industrial" /></label>
             <label className="field"><span>Owner</span><input value={form.owner} onChange={(e) => setForm({ ...form, owner: e.target.value })} /></label>
             <label className="field" style={{ gridColumn: "1 / -1" }}><span>Description</span><textarea value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} rows={3} /></label>
             <label className="field"><span>Starting data</span>
               <select value={form.seed} onChange={(e) => setForm({ ...form, seed: e.target.value })}>
                 <option value="empty">Empty registers</option>
                 <option value="template">Readiness template (blank scores)</option>
-                <option value="demo">KCC demo data (sample only)</option>
+                <option value="demo">Apex demo data (sample only)</option>
               </select>
             </label>
           </div>
@@ -1193,7 +1193,7 @@ function Auth({
   return (
     <div className="auth">
       <form className="auth-card" onSubmit={submit}>
-        <p className="eyebrow">Kamoto Copper Company</p>
+        <p className="eyebrow">Apex Industrial</p>
         <h1>Sign in</h1>
         <p className="lede">Operational readiness workspace. Accounts are issued by an administrator.</p>
         <label className="field">
@@ -3373,7 +3373,7 @@ function Integration({ user }: { user: User }) {
           <label className="field"><span>SMTP host</span><input value={cfg.smtp.host} disabled={!admin} placeholder="smtp.plant.local" onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, host: e.target.value } })} /></label>
           <label className="field"><span>Port</span><input type="number" value={cfg.smtp.port} disabled={!admin} onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, port: Number(e.target.value) } })} /></label>
           <label className="field"><span>From</span><input value={cfg.smtp.from_addr} disabled={!admin} onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, from_addr: e.target.value } })} /></label>
-          <label className="field"><span>Notify to</span><input value={cfg.smtp.to} disabled={!admin} placeholder="reliability@kcc.local" onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, to: e.target.value } })} /></label>
+          <label className="field"><span>Notify to</span><input value={cfg.smtp.to} disabled={!admin} placeholder="reliability@apex.local" onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, to: e.target.value } })} /></label>
           <label className="field"><span>Username</span><input value={cfg.smtp.user} disabled={!admin} onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, user: e.target.value } })} /></label>
           <label className="field"><span>Password</span><input type="password" value={cfg.smtp.password} disabled={!admin} onChange={(e) => setCfg({ ...cfg, smtp: { ...cfg.smtp, password: e.target.value } })} /></label>
           <label className="field"><span>Digest hour</span><input type="number" min={0} max={23} value={cfg.notify.digest_hour} disabled={!admin} onChange={(e) => setCfg({ ...cfg, notify: { ...cfg.notify, digest_hour: Number(e.target.value) } })} /></label>

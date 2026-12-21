@@ -9,7 +9,7 @@ Local development stores data in SQLite (`data/ors.sqlite`) and uploaded files i
 There is no public sign-up. Use the built-in administrator:
 
 - Username: `Admin`
-- Password: `KCC-Admin-2026` unless you set `ORS_ADMIN_PASSWORD`
+- Password: `Apex-Admin-2026` unless you set `ORS_ADMIN_PASSWORD`
 
 Only Admin can add users (Admin page). A password is generated for each new account and can be edited before save.
 

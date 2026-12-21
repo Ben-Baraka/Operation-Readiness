@@ -3,7 +3,7 @@ Operational Readiness — cPanel install
 
 Sign in (hardcoded administrator)
   Username: Admin
-  Password: KCC-Admin-2026
+  Password: Apex-Admin-2026
 
 There is no public sign-up. Only Admin can add users. Each new user gets a
 generated password that you can edit before saving.
@@ -38,7 +38,7 @@ This app is Python (Flask) + a built React UI. cPanel must have
 
 5. Restart the Python application in Setup Python App.
 
-6. Open the site URL and sign in as Admin / KCC-Admin-2026
+6. Open the site URL and sign in as Admin / Apex-Admin-2026
 
 First load creates the SQLite database and seeds the registers. That can take
 a minute. Documents you upload are stored in data/files/.

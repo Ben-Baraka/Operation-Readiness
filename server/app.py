@@ -31,11 +31,11 @@ DIST = ROOT / "dist"
 TODAY = date(2026, 8, 25)
 
 ADMIN_USER = os.environ.get("ORS_ADMIN_USER", "Admin")
-ADMIN_PASSWORD = os.environ.get("ORS_ADMIN_PASSWORD", "KCC-Admin-2026")
+ADMIN_PASSWORD = os.environ.get("ORS_ADMIN_PASSWORD", "Apex-Admin-2026")
 ADMIN_EMAIL = "admin"
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("ORS_SECRET", "kcc-ors-local-dev")
+app.secret_key = os.environ.get("ORS_SECRET", "apex-ors-local-dev")
 _cors_origins = ["http://localhost:5174", "http://127.0.0.1:5174"]
 _cors_origins.extend(x.strip() for x in os.environ.get("ORS_ORIGIN", "").split(",") if x.strip())
 if os.environ.get("VERCEL_URL"):
@@ -522,33 +522,33 @@ def seed(con: sqlite3.Connection | None = None, demo: bool = True):
                 ),
             )
         punches = [
-            ("PN-001", "KCC-CON-CRU-CV05", "Mechanical", "A", "Additional guarding and pull-cord test regime at CV05 tail pulley", "HSE", "Area Manager", "2026-06-30", "Open"),
-            ("PN-002", "KCC-HYD-SX-MS01", "Civil", "A", "Bund coating incomplete on E1 settler", "Commissioning", "Project Eng.", "2026-08-10", "Open"),
-            ("PN-003", "KCC-CON-DEW-PF01", "Electrical", "B", "Local isolator label missing on filter press HPU", "Commissioning", "Electrical Eng.", "2026-09-15", "Open"),
-            ("PN-004", "KCC-CON-FLO", "Process", "C", "Sample point SP-FLO-04 orientation to be reversed", "Process Eng.", "Process Eng.", "2026-10-01", "Open"),
-            ("PN-005", "KCC-HYD-EW-RE01", "Electrical", "A", "DC earth fault relay not yet function-tested", "Commissioning", "Electrical Eng.", "2026-08-30", "Open"),
-            ("PN-006", "KCC-CON-MIL-SP07", "Mechanical", "B", "Gland water strainer blocked — throatbush wear out of limit", "Operations", "Maintenance Eng.", "2026-08-26", "Open"),
+            ("PN-001", "APEX-CON-CRU-CV05", "Mechanical", "A", "Additional guarding and pull-cord test regime at CV05 tail pulley", "HSE", "Area Manager", "2026-06-30", "Open"),
+            ("PN-002", "APEX-HYD-SX-MS01", "Civil", "A", "Bund coating incomplete on E1 settler", "Commissioning", "Project Eng.", "2026-08-10", "Open"),
+            ("PN-003", "APEX-CON-DEW-PF01", "Electrical", "B", "Local isolator label missing on filter press HPU", "Commissioning", "Electrical Eng.", "2026-09-15", "Open"),
+            ("PN-004", "APEX-CON-FLO", "Process", "C", "Sample point SP-FLO-04 orientation to be reversed", "Process Eng.", "Process Eng.", "2026-10-01", "Open"),
+            ("PN-005", "APEX-HYD-EW-RE01", "Electrical", "A", "DC earth fault relay not yet function-tested", "Commissioning", "Electrical Eng.", "2026-08-30", "Open"),
+            ("PN-006", "APEX-CON-MIL-SP07", "Mechanical", "B", "Gland water strainer blocked — throatbush wear out of limit", "Operations", "Maintenance Eng.", "2026-08-26", "Open"),
         ]
         con.executemany("INSERT OR REPLACE INTO punches VALUES (?,?,?,?,?,?,?,?,?)", punches)
         spares = [
-            ("SP-001", "Ball mill trunnion relief valve kit", "KCC-CON-MIL-BM01-LUB", "A", 1, 0, "Yes", 42, "A-12-04"),
-            ("SP-002", "Warman 12/10 AH impeller", "KCC-CON-MIL-SP07", "A", 1, 1, "Yes", 90, "B-03-11"),
-            ("SP-003", "Warman 12/10 AH throatbush", "KCC-CON-MIL-SP07", "A", 2, 0, "No", 60, "B-03-12"),
-            ("SP-004", "CV05 splice kit", "KCC-CON-CRU-CV05", "A", 1, 1, "No", 21, "C-01-02"),
-            ("SP-005", "Flotation cell V-belt set", "KCC-CON-FLO-CE01", "B", 2, 4, "No", 14, "C-08-01"),
-            ("SP-006", "SX pump mechanical seal kit", "KCC-HYD-SX-PU12", "A", 2, 1, "Yes", 45, "D-02-09"),
-            ("SP-007", "Filter press cloth set", "KCC-CON-DEW-PF01", "B", 1, 0, "Yes", 75, "E-04-01"),
-            ("SP-008", "Filter press HPU", "KCC-CON-DEW-PF01", "A", 1, 0, "Yes", 180, "E-04-02"),
+            ("SP-001", "Ball mill trunnion relief valve kit", "APEX-CON-MIL-BM01-LUB", "A", 1, 0, "Yes", 42, "A-12-04"),
+            ("SP-002", "Warman 12/10 AH impeller", "APEX-CON-MIL-SP07", "A", 1, 1, "Yes", 90, "B-03-11"),
+            ("SP-003", "Warman 12/10 AH throatbush", "APEX-CON-MIL-SP07", "A", 2, 0, "No", 60, "B-03-12"),
+            ("SP-004", "CV05 splice kit", "APEX-CON-CRU-CV05", "A", 1, 1, "No", 21, "C-01-02"),
+            ("SP-005", "Flotation cell V-belt set", "APEX-CON-FLO-CE01", "B", 2, 4, "No", 14, "C-08-01"),
+            ("SP-006", "SX pump mechanical seal kit", "APEX-HYD-SX-PU12", "A", 2, 1, "Yes", 45, "D-02-09"),
+            ("SP-007", "Filter press cloth set", "APEX-CON-DEW-PF01", "B", 1, 0, "Yes", 75, "E-04-01"),
+            ("SP-008", "Filter press HPU", "APEX-CON-DEW-PF01", "A", 1, 0, "Yes", 180, "E-04-02"),
         ]
         con.executemany("INSERT OR REPLACE INTO spares VALUES (?,?,?,?,?,?,?,?,?)", spares)
         docs = [
-            ("DOC-001", "PRO-MIL-014 Lube skid pressure check", "Procedure", "KCC-CON-MIL-BM01-LUB", "Mechanical", "Issued", "Maintenance Eng.", "Yes"),
-            ("DOC-002", "PRO-PMP-007 Slurry pump wear inspection", "Procedure", "KCC-CON-MIL-SP07", "Mechanical", "Issued", "Maintenance Eng.", "Yes"),
-            ("DOC-003", "As-built P&ID flotation 2025 upgrade", "P&ID", "KCC-CON-FLO", "Process", "In progress", "Document Ctrl.", "No"),
-            ("DOC-004", "Larox PF vendor data book", "Manual", "KCC-CON-DEW-PF01", "Mechanical", "Partial", "Document Ctrl.", "No"),
-            ("DOC-005", "EW rectifier protection settings", "Datasheet", "KCC-HYD-EW-RE01", "Electrical", "Issued", "Electrical Eng.", "Yes"),
-            ("DOC-006", "SX mixer-settler HAZOP close-out", "HAZOP", "KCC-HYD-SX-MS01", "Process", "Issued", "Process Eng.", "Yes"),
-            ("DOC-007", "Concentrator mass balance Rev C", "Design", "KCC-CON", "Process", "Approved", "Project Eng. Manager", "Yes"),
+            ("DOC-001", "PRO-MIL-014 Lube skid pressure check", "Procedure", "APEX-CON-MIL-BM01-LUB", "Mechanical", "Issued", "Maintenance Eng.", "Yes"),
+            ("DOC-002", "PRO-PMP-007 Slurry pump wear inspection", "Procedure", "APEX-CON-MIL-SP07", "Mechanical", "Issued", "Maintenance Eng.", "Yes"),
+            ("DOC-003", "As-built P&ID flotation 2025 upgrade", "P&ID", "APEX-CON-FLO", "Process", "In progress", "Document Ctrl.", "No"),
+            ("DOC-004", "Larox PF vendor data book", "Manual", "APEX-CON-DEW-PF01", "Mechanical", "Partial", "Document Ctrl.", "No"),
+            ("DOC-005", "EW rectifier protection settings", "Datasheet", "APEX-HYD-EW-RE01", "Electrical", "Issued", "Electrical Eng.", "Yes"),
+            ("DOC-006", "SX mixer-settler HAZOP close-out", "HAZOP", "APEX-HYD-SX-MS01", "Process", "Issued", "Process Eng.", "Yes"),
+            ("DOC-007", "Concentrator mass balance Rev C", "Design", "APEX-CON", "Process", "Approved", "Project Eng. Manager", "Yes"),
         ]
         con.executemany(
             """INSERT OR REPLACE INTO documents(doc_id, title, type, asset_id, discipline, status, owner, received)
@@ -769,9 +769,9 @@ def migrate_legacy_project(con: sqlite3.Connection):
                 """INSERT INTO projects(code, name, site, description, owner, status, seed, created_at, created_by)
                    VALUES (?,?,?,?,?,?,?,?,?)""",
                 (
-                    "KCC",
-                    "KCC Concentrator",
-                    "Kamoto Copper Company",
+                    "APEX",
+                    "Apex Concentrator",
+                    "Apex Industrial",
                     "Migrated from the original workspace.",
                     "System Admin",
                     "Active",

@@ -369,7 +369,7 @@
       "Key & relationship": "-",
       "UI control": "Text",
       "Screen": "Asset detail",
-      "Notes": "e.g. KCC-CON-MIL-BM01"
+      "Notes": "e.g. APEX-CON-MIL-BM01"
     },
     {
       "Entity / table": "asset",
@@ -1825,10 +1825,10 @@
   "goldenThread": "Functional location  >  Function  >  Functional failure  >  Failure mode  >  Consequence  >  Task type (RCM logic)  >  Task / inspection checkpoint  >  Execution record  >  Defect / action  >  Readiness evidence  >  Gate sign-off",
   "assets": [
     {
-      "Asset ID": "KCC",
+      "Asset ID": "APEX",
       "Level": "1 - Site",
-      "Functional location": "KCC",
-      "Description": "Kamoto Copper Company operation",
+      "Functional location": "APEX",
+      "Description": "Apex Industrial operation",
       "Parent asset": "-",
       "Equipment class": "-",
       "Manufacturer / model": "-",
@@ -1837,11 +1837,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON",
+      "Asset ID": "APEX-CON",
       "Level": "2 - Plant",
-      "Functional location": "KCC-CON",
+      "Functional location": "APEX-CON",
       "Description": "Concentrator",
-      "Parent asset": "KCC",
+      "Parent asset": "APEX",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1849,11 +1849,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON-CRU",
+      "Asset ID": "APEX-CON-CRU",
       "Level": "3 - Area",
-      "Functional location": "KCC-CON-CRU",
+      "Functional location": "APEX-CON-CRU",
       "Description": "Crushing",
-      "Parent asset": "KCC-CON",
+      "Parent asset": "APEX-CON",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1861,11 +1861,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON-MIL",
+      "Asset ID": "APEX-CON-MIL",
       "Level": "3 - Area",
-      "Functional location": "KCC-CON-MIL",
+      "Functional location": "APEX-CON-MIL",
       "Description": "Milling",
-      "Parent asset": "KCC-CON",
+      "Parent asset": "APEX-CON",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1873,11 +1873,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON-FLO",
+      "Asset ID": "APEX-CON-FLO",
       "Level": "3 - Area",
-      "Functional location": "KCC-CON-FLO",
+      "Functional location": "APEX-CON-FLO",
       "Description": "Flotation",
-      "Parent asset": "KCC-CON",
+      "Parent asset": "APEX-CON",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1885,11 +1885,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON-DEW",
+      "Asset ID": "APEX-CON-DEW",
       "Level": "3 - Area",
-      "Functional location": "KCC-CON-DEW",
+      "Functional location": "APEX-CON-DEW",
       "Description": "Thickening & filtration",
-      "Parent asset": "KCC-CON",
+      "Parent asset": "APEX-CON",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1897,11 +1897,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-HYD",
+      "Asset ID": "APEX-HYD",
       "Level": "2 - Plant",
-      "Functional location": "KCC-HYD",
+      "Functional location": "APEX-HYD",
       "Description": "Hydrometallurgical plant",
-      "Parent asset": "KCC",
+      "Parent asset": "APEX",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1909,11 +1909,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-HYD-LCH",
+      "Asset ID": "APEX-HYD-LCH",
       "Level": "3 - Area",
-      "Functional location": "KCC-HYD-LCH",
+      "Functional location": "APEX-HYD-LCH",
       "Description": "Leaching",
-      "Parent asset": "KCC-HYD",
+      "Parent asset": "APEX-HYD",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1921,11 +1921,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-HYD-SX",
+      "Asset ID": "APEX-HYD-SX",
       "Level": "3 - Area",
-      "Functional location": "KCC-HYD-SX",
+      "Functional location": "APEX-HYD-SX",
       "Description": "Solvent extraction",
-      "Parent asset": "KCC-HYD",
+      "Parent asset": "APEX-HYD",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1933,11 +1933,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-HYD-EW",
+      "Asset ID": "APEX-HYD-EW",
       "Level": "3 - Area",
-      "Functional location": "KCC-HYD-EW",
+      "Functional location": "APEX-HYD-EW",
       "Description": "Electrowinning",
-      "Parent asset": "KCC-HYD",
+      "Parent asset": "APEX-HYD",
       "Equipment class": "-",
       "Manufacturer / model": "-",
       "Key nameplate data": "-",
@@ -1945,11 +1945,11 @@
       "Criticality": "-"
     },
     {
-      "Asset ID": "KCC-CON-MIL-BM01",
+      "Asset ID": "APEX-CON-MIL-BM01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-MIL-BM01",
+      "Functional location": "APEX-CON-MIL-BM01",
       "Description": "Ball mill 01",
-      "Parent asset": "KCC-CON-MIL",
+      "Parent asset": "APEX-CON-MIL",
       "Equipment class": "Mill - ball",
       "Manufacturer / model": "Metso 5.5 x 8.5 m",
       "Key nameplate data": "4500 kW, 13.5 rpm",
@@ -1957,11 +1957,11 @@
       "Criticality": "A"
     },
     {
-      "Asset ID": "KCC-CON-MIL-BM01-LUB",
+      "Asset ID": "APEX-CON-MIL-BM01-LUB",
       "Level": "6 - Component",
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Description": "Ball mill 01 trunnion lubrication unit",
-      "Parent asset": "KCC-CON-MIL-BM01",
+      "Parent asset": "APEX-CON-MIL-BM01",
       "Equipment class": "Lubrication system",
       "Manufacturer / model": "Vendor skid",
       "Key nameplate data": "2 x 100% pumps, 40 bar",
@@ -1969,11 +1969,11 @@
       "Criticality": "A"
     },
     {
-      "Asset ID": "KCC-CON-FLO-CE01",
+      "Asset ID": "APEX-CON-FLO-CE01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-FLO-CE01",
+      "Functional location": "APEX-CON-FLO-CE01",
       "Description": "Rougher flotation cell 01",
-      "Parent asset": "KCC-CON-FLO",
+      "Parent asset": "APEX-CON-FLO",
       "Equipment class": "Flotation cell",
       "Manufacturer / model": "Outotec TC-100",
       "Key nameplate data": "100 m3, 90 kW",
@@ -1981,11 +1981,11 @@
       "Criticality": "B"
     },
     {
-      "Asset ID": "KCC-CON-DEW-TH01",
+      "Asset ID": "APEX-CON-DEW-TH01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-DEW-TH01",
+      "Functional location": "APEX-CON-DEW-TH01",
       "Description": "Concentrate thickener 01",
-      "Parent asset": "KCC-CON-DEW",
+      "Parent asset": "APEX-CON-DEW",
       "Equipment class": "Thickener",
       "Manufacturer / model": "High rate 24 m",
       "Key nameplate data": "Rake torque 250 kNm",
@@ -1993,11 +1993,11 @@
       "Criticality": "B"
     },
     {
-      "Asset ID": "KCC-CON-DEW-PF01",
+      "Asset ID": "APEX-CON-DEW-PF01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-DEW-PF01",
+      "Functional location": "APEX-CON-DEW-PF01",
       "Description": "Concentrate pressure filter 01",
-      "Parent asset": "KCC-CON-DEW",
+      "Parent asset": "APEX-CON-DEW",
       "Equipment class": "Filter press",
       "Manufacturer / model": "Larox PF",
       "Key nameplate data": "16 bar squeeze",
@@ -2005,11 +2005,11 @@
       "Criticality": "B"
     },
     {
-      "Asset ID": "KCC-HYD-SX-MS01",
+      "Asset ID": "APEX-HYD-SX-MS01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-HYD-SX-MS01",
+      "Functional location": "APEX-HYD-SX-MS01",
       "Description": "SX mixer-settler E1",
-      "Parent asset": "KCC-HYD-SX",
+      "Parent asset": "APEX-HYD-SX",
       "Equipment class": "Mixer-settler",
       "Manufacturer / model": "-",
       "Key nameplate data": "Organic/aqueous 1:1",
@@ -2017,11 +2017,11 @@
       "Criticality": "A"
     },
     {
-      "Asset ID": "KCC-HYD-SX-PU12",
+      "Asset ID": "APEX-HYD-SX-PU12",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-HYD-SX-PU12",
+      "Functional location": "APEX-HYD-SX-PU12",
       "Description": "Loaded organic transfer pump 12",
-      "Parent asset": "KCC-HYD-SX",
+      "Parent asset": "APEX-HYD-SX",
       "Equipment class": "Pump - centrifugal",
       "Manufacturer / model": "Warman/Ahlstrom",
       "Key nameplate data": "250 m3/h, 45 m head",
@@ -2029,11 +2029,11 @@
       "Criticality": "B"
     },
     {
-      "Asset ID": "KCC-HYD-EW-RE01",
+      "Asset ID": "APEX-HYD-EW-RE01",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Description": "EW rectifier 01",
-      "Parent asset": "KCC-HYD-EW",
+      "Parent asset": "APEX-HYD-EW",
       "Equipment class": "Rectifier",
       "Manufacturer / model": "-",
       "Key nameplate data": "12 kA, 300 V DC",
@@ -2041,11 +2041,11 @@
       "Criticality": "A"
     },
     {
-      "Asset ID": "KCC-CON-CRU-CV05",
+      "Asset ID": "APEX-CON-CRU-CV05",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Description": "Conveyor CV05 mill feed",
-      "Parent asset": "KCC-CON-CRU",
+      "Parent asset": "APEX-CON-CRU",
       "Equipment class": "Conveyor - belt",
       "Manufacturer / model": "1200 mm, 180 m",
       "Key nameplate data": "800 t/h, 132 kW",
@@ -2053,11 +2053,11 @@
       "Criticality": "A"
     },
     {
-      "Asset ID": "KCC-CON-MIL-SP07",
+      "Asset ID": "APEX-CON-MIL-SP07",
       "Level": "5 - Equipment",
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Description": "Cyclone feed slurry pump 07",
-      "Parent asset": "KCC-CON-MIL",
+      "Parent asset": "APEX-CON-MIL",
       "Equipment class": "Pump - slurry",
       "Manufacturer / model": "Warman 12/10 AH",
       "Key nameplate data": "1200 m3/h, 35 m",
@@ -2092,7 +2092,7 @@
   "fmeca": [
     {
       "Line": 1,
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Function (with performance standard)": "Supply oil to trunnion bearings at 40 bar and 40-50 C, continuously",
       "Functional failure": "No oil supply to bearing",
       "Failure mode": "Duty lube pump fails to deliver pressure",
@@ -2116,7 +2116,7 @@
     },
     {
       "Line": 2,
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Function (with performance standard)": "As above",
       "Functional failure": "Contaminated oil delivered to bearing",
       "Failure mode": "Oil contaminated with water / solids",
@@ -2140,7 +2140,7 @@
     },
     {
       "Line": 3,
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Function (with performance standard)": "Pump 1200 m3/h of cyclone feed slurry at 35 m head",
       "Functional failure": "Insufficient flow / head",
       "Failure mode": "Impeller worn",
@@ -2164,7 +2164,7 @@
     },
     {
       "Line": 4,
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Function (with performance standard)": "As above",
       "Functional failure": "Loss of containment",
       "Failure mode": "Gland seal / shaft sleeve leak",
@@ -2188,7 +2188,7 @@
     },
     {
       "Line": 5,
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Function (with performance standard)": "Convey 800 t/h of crushed ore to mill feed bin",
       "Functional failure": "Belt stops / cannot convey",
       "Failure mode": "Belt torn by tramp metal",
@@ -2212,7 +2212,7 @@
     },
     {
       "Line": 6,
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Function (with performance standard)": "As above",
       "Functional failure": "Belt misaligned",
       "Failure mode": "Belt tracking off centre",
@@ -2236,7 +2236,7 @@
     },
     {
       "Line": 7,
-      "Functional location": "KCC-CON-FLO-CE01",
+      "Functional location": "APEX-CON-FLO-CE01",
       "Function (with performance standard)": "Provide 100 m3 of aerated agitated pulp for rougher flotation",
       "Functional failure": "No agitation",
       "Failure mode": "Agitator drive belt failure",
@@ -2260,7 +2260,7 @@
     },
     {
       "Line": 8,
-      "Functional location": "KCC-CON-DEW-TH01",
+      "Functional location": "APEX-CON-DEW-TH01",
       "Function (with performance standard)": "Thicken concentrate to 60% solids at 250 kNm rake torque",
       "Functional failure": "Rake stalls",
       "Failure mode": "Rake overload / bed too dense",
@@ -2284,7 +2284,7 @@
     },
     {
       "Line": 9,
-      "Functional location": "KCC-HYD-SX-MS01",
+      "Functional location": "APEX-HYD-SX-MS01",
       "Function (with performance standard)": "Extract copper from PLS with organic phase at target O/A ratio",
       "Functional failure": "Loss of organic containment",
       "Failure mode": "Organic overflow / bund breach",
@@ -2308,7 +2308,7 @@
     },
     {
       "Line": 10,
-      "Functional location": "KCC-HYD-SX-PU12",
+      "Functional location": "APEX-HYD-SX-PU12",
       "Function (with performance standard)": "Transfer 250 m3/h of loaded organic to the strip stage",
       "Functional failure": "No flow",
       "Failure mode": "Mechanical seal failure",
@@ -2332,7 +2332,7 @@
     },
     {
       "Line": 11,
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Function (with performance standard)": "Deliver 12 kA DC at 300 V to the cell house",
       "Functional failure": "No DC output",
       "Failure mode": "Rectifier transformer cooling failure",
@@ -2356,7 +2356,7 @@
     },
     {
       "Line": 12,
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Function (with performance standard)": "As above",
       "Functional failure": "Hidden loss of protection",
       "Failure mode": "DC earth fault detection inoperative",
@@ -2708,7 +2708,7 @@
     {
       "Task ID": "T-001",
       "FMECA line": 1,
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Task description": "Check lube skid discharge pressure, flow and filter differential; record readings",
       "Task type": "TBM",
       "Freq. value": 1,
@@ -2728,7 +2728,7 @@
     {
       "Task ID": "T-002",
       "FMECA line": 1,
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Task description": "Standby lube pump changeover and function test",
       "Task type": "FF",
       "Freq. value": 6,
@@ -2748,7 +2748,7 @@
     {
       "Task ID": "T-003",
       "FMECA line": 2,
-      "Functional location": "KCC-CON-MIL-BM01-LUB",
+      "Functional location": "APEX-CON-MIL-BM01-LUB",
       "Task description": "Draw oil sample; particle count, water content, viscosity, wear metals",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2768,7 +2768,7 @@
     {
       "Task ID": "T-004",
       "FMECA line": 3,
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Task description": "Slurry pump wear inspection: throatbush, impeller clearance, liner thickness",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2788,7 +2788,7 @@
     {
       "Task ID": "T-005",
       "FMECA line": 4,
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Task description": "Operator check: gland water pressure, leakage, guarding, abnormal noise",
       "Task type": "Inspection",
       "Freq. value": 1,
@@ -2808,7 +2808,7 @@
     {
       "Task ID": "T-006",
       "FMECA line": 5,
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Task description": "Belt condition inspection: cover damage, splice, edge, rip detector cable",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2828,7 +2828,7 @@
     {
       "Task ID": "T-007",
       "FMECA line": 5,
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Task description": "Function test of tramp metal magnet, metal detector and belt rip detector",
       "Task type": "FF",
       "Freq. value": 1,
@@ -2848,7 +2848,7 @@
     {
       "Task ID": "T-008",
       "FMECA line": 6,
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Task description": "Operator route: belt tracking, spillage, idler noise, chute condition",
       "Task type": "Inspection",
       "Freq. value": 1,
@@ -2868,7 +2868,7 @@
     {
       "Task ID": "T-009",
       "FMECA line": 7,
-      "Functional location": "KCC-CON-FLO-CE01",
+      "Functional location": "APEX-CON-FLO-CE01",
       "Task description": "Agitator drive belt tension, alignment and condition check",
       "Task type": "TBM",
       "Freq. value": 1,
@@ -2888,7 +2888,7 @@
     {
       "Task ID": "T-010",
       "FMECA line": 8,
-      "Functional location": "KCC-CON-DEW-TH01",
+      "Functional location": "APEX-CON-DEW-TH01",
       "Task description": "Verify rake torque transmitter calibration and auto-lift interlock",
       "Task type": "FF",
       "Freq. value": 6,
@@ -2908,7 +2908,7 @@
     {
       "Task ID": "T-011",
       "FMECA line": 9,
-      "Functional location": "KCC-HYD-SX-MS01",
+      "Functional location": "APEX-HYD-SX-MS01",
       "Task description": "Bund integrity inspection, level alarm verification, crud level check",
       "Task type": "FF",
       "Freq. value": 1,
@@ -2928,7 +2928,7 @@
     {
       "Task ID": "T-012",
       "FMECA line": 10,
-      "Functional location": "KCC-HYD-SX-PU12",
+      "Functional location": "APEX-HYD-SX-PU12",
       "Task description": "Mechanical seal and flush system inspection; check for organic leakage",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2948,7 +2948,7 @@
     {
       "Task ID": "T-013",
       "FMECA line": 10,
-      "Functional location": "KCC-HYD-SX-PU12",
+      "Functional location": "APEX-HYD-SX-PU12",
       "Task description": "Vibration survey - bearing and seal condition trending",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2968,7 +2968,7 @@
     {
       "Task ID": "T-014",
       "FMECA line": 11,
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Task description": "Thermographic survey of rectifier, transformer and DC busbars under load",
       "Task type": "CBM",
       "Freq. value": 1,
@@ -2988,7 +2988,7 @@
     {
       "Task ID": "T-015",
       "FMECA line": 12,
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Task description": "Protection relay secondary injection and DC earth fault function test",
       "Task type": "FF",
       "Freq. value": 6,
@@ -3011,7 +3011,7 @@
       "Action ID": "A-001",
       "Source type": "FMECA",
       "Source ref": "Line 12",
-      "Functional location": "KCC-HYD-EW-RE01",
+      "Functional location": "APEX-HYD-EW-RE01",
       "Action description": "Establish and load the 6-monthly protection relay function test into the CMMS; hidden failure currently untested",
       "Category": "Maintenance",
       "Priority": "P1",
@@ -3029,7 +3029,7 @@
       "Action ID": "A-002",
       "Source type": "FMECA",
       "Source ref": "Line 9",
-      "Functional location": "KCC-HYD-SX-MS01",
+      "Functional location": "APEX-HYD-SX-MS01",
       "Action description": "Repair bund coating and reinstate the high-level alarm on the E1 settler",
       "Category": "Engineering",
       "Priority": "P1",
@@ -3047,7 +3047,7 @@
       "Action ID": "A-003",
       "Source type": "Inspection",
       "Source ref": "INS-2026-0812",
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Action description": "Replace worn throatbush on cyclone feed pump 07 - clearance out of limit",
       "Category": "Maintenance",
       "Priority": "P2",
@@ -3065,7 +3065,7 @@
       "Action ID": "A-004",
       "Source type": "Readiness",
       "Source ref": "RD-06-02",
-      "Functional location": "KCC-CON-DEW-PF01",
+      "Functional location": "APEX-CON-DEW-PF01",
       "Action description": "Complete vendor training for filter press operators (12 operators) before handover",
       "Category": "Training",
       "Priority": "P1",
@@ -3083,7 +3083,7 @@
       "Action ID": "A-005",
       "Source type": "Readiness",
       "Source ref": "RD-08-01",
-      "Functional location": "KCC-CON-DEW-PF01",
+      "Functional location": "APEX-CON-DEW-PF01",
       "Action description": "Procure and receipt the insurance spares list for the filter press (hydraulic power pack, cloth set)",
       "Category": "Procurement",
       "Priority": "P1",
@@ -3101,7 +3101,7 @@
       "Action ID": "A-006",
       "Source type": "Audit",
       "Source ref": "AUD-2026-03",
-      "Functional location": "KCC-CON-FLO",
+      "Functional location": "APEX-CON-FLO",
       "Action description": "Update flotation area P&IDs to as-built following the 2025 cell upgrade",
       "Category": "Documentation",
       "Priority": "P2",
@@ -3119,7 +3119,7 @@
       "Action ID": "A-007",
       "Source type": "Incident",
       "Source ref": "INC-2026-0117",
-      "Functional location": "KCC-CON-CRU-CV05",
+      "Functional location": "APEX-CON-CRU-CV05",
       "Action description": "Install additional guarding and a pull-cord test regime at the CV05 tail pulley",
       "Category": "HSE",
       "Priority": "P1",
@@ -3137,7 +3137,7 @@
       "Action ID": "A-008",
       "Source type": "FMECA",
       "Source ref": "Line 3",
-      "Functional location": "KCC-CON-MIL-SP07",
+      "Functional location": "APEX-CON-MIL-SP07",
       "Action description": "Trial a higher chrome impeller to extend life; evaluate over 3 months",
       "Category": "Engineering",
       "Priority": "P3",
@@ -3154,7 +3154,7 @@
   ],
   "inspection": {
     "sheetId": "INS-TEMPLATE-001",
-    "route": "KCC-CON-MIL - Milling area operator route",
+    "route": "APEX-CON-MIL - Milling area operator route",
     "frequency": "Per shift",
     "equipment": "BM01 lube skid, SP07 cyclone feed pump, CV05 mill feed conveyor",
     "reference": "OPR-RND-001",
@@ -3163,7 +3163,7 @@
       {
         "No.": 1,
         "Source task": "T-001",
-        "Functional location": "KCC-CON-MIL-BM01-LUB",
+        "Functional location": "APEX-CON-MIL-BM01-LUB",
         "Checkpoint": "Lube skid discharge pressure",
         "Method": "Measure",
         "Acceptance criteria": "Within operating band",
@@ -3179,7 +3179,7 @@
       {
         "No.": 2,
         "Source task": "T-001",
-        "Functional location": "KCC-CON-MIL-BM01-LUB",
+        "Functional location": "APEX-CON-MIL-BM01-LUB",
         "Checkpoint": "Oil temperature at bearing return",
         "Method": "Measure",
         "Acceptance criteria": "Within operating band",
@@ -3195,7 +3195,7 @@
       {
         "No.": 3,
         "Source task": "T-001",
-        "Functional location": "KCC-CON-MIL-BM01-LUB",
+        "Functional location": "APEX-CON-MIL-BM01-LUB",
         "Checkpoint": "Filter differential pressure",
         "Method": "Measure",
         "Acceptance criteria": "Below changeout limit",
@@ -3211,7 +3211,7 @@
       {
         "No.": 4,
         "Source task": "T-001",
-        "Functional location": "KCC-CON-MIL-BM01-LUB",
+        "Functional location": "APEX-CON-MIL-BM01-LUB",
         "Checkpoint": "Oil level in reservoir",
         "Method": "Visual",
         "Acceptance criteria": "Between min and max sight glass marks",
@@ -3227,7 +3227,7 @@
       {
         "No.": 5,
         "Source task": "T-001",
-        "Functional location": "KCC-CON-MIL-BM01-LUB",
+        "Functional location": "APEX-CON-MIL-BM01-LUB",
         "Checkpoint": "Visible leaks on skid, hoses and fittings",
         "Method": "Visual",
         "Acceptance criteria": "No leak; no oil on bund floor",
@@ -3243,7 +3243,7 @@
       {
         "No.": 6,
         "Source task": "T-005",
-        "Functional location": "KCC-CON-MIL-SP07",
+        "Functional location": "APEX-CON-MIL-SP07",
         "Checkpoint": "Gland water pressure",
         "Method": "Measure",
         "Acceptance criteria": "Above seal water minimum",
@@ -3259,7 +3259,7 @@
       {
         "No.": 7,
         "Source task": "T-005",
-        "Functional location": "KCC-CON-MIL-SP07",
+        "Functional location": "APEX-CON-MIL-SP07",
         "Checkpoint": "Gland leakage rate",
         "Method": "Visual",
         "Acceptance criteria": "Weeping only, no jet or spray",
@@ -3275,7 +3275,7 @@
       {
         "No.": 8,
         "Source task": "T-005",
-        "Functional location": "KCC-CON-MIL-SP07",
+        "Functional location": "APEX-CON-MIL-SP07",
         "Checkpoint": "Abnormal noise or vibration at pump and motor",
         "Method": "Listen",
         "Acceptance criteria": "No abnormal noise; no cavitation",
@@ -3291,7 +3291,7 @@
       {
         "No.": 9,
         "Source task": "T-005",
-        "Functional location": "KCC-CON-MIL-SP07",
+        "Functional location": "APEX-CON-MIL-SP07",
         "Checkpoint": "Guarding in place and secure",
         "Method": "Visual",
         "Acceptance criteria": "All guards fitted, fasteners complete",
@@ -3307,7 +3307,7 @@
       {
         "No.": 10,
         "Source task": "T-005",
-        "Functional location": "KCC-CON-MIL-SP07",
+        "Functional location": "APEX-CON-MIL-SP07",
         "Checkpoint": "Bearing housing temperature",
         "Method": "Measure",
         "Acceptance criteria": "Below alarm limit",
@@ -3323,7 +3323,7 @@
       {
         "No.": 11,
         "Source task": "T-008",
-        "Functional location": "KCC-CON-CRU-CV05",
+        "Functional location": "APEX-CON-CRU-CV05",
         "Checkpoint": "Belt tracking at head, tail and loading point",
         "Method": "Visual",
         "Acceptance criteria": "Belt centred, no edge contact with structure",
@@ -3339,7 +3339,7 @@
       {
         "No.": 12,
         "Source task": "T-008",
-        "Functional location": "KCC-CON-CRU-CV05",
+        "Functional location": "APEX-CON-CRU-CV05",
         "Checkpoint": "Spillage under conveyor and at transfer chute",
         "Method": "Visual",
         "Acceptance criteria": "No accumulation above the walkway level",
@@ -3355,7 +3355,7 @@
       {
         "No.": 13,
         "Source task": "T-008",
-        "Functional location": "KCC-CON-CRU-CV05",
+        "Functional location": "APEX-CON-CRU-CV05",
         "Checkpoint": "Idler condition - seized, noisy or missing rollers",
         "Method": "Listen",
         "Acceptance criteria": "All rollers turning, no squeal",
@@ -3371,7 +3371,7 @@
       {
         "No.": 14,
         "Source task": "T-008",
-        "Functional location": "KCC-CON-CRU-CV05",
+        "Functional location": "APEX-CON-CRU-CV05",
         "Checkpoint": "Pull-cord and emergency stop devices accessible and undamaged",
         "Method": "Visual",
         "Acceptance criteria": "All devices visible, reachable, cable tensioned",
@@ -3387,7 +3387,7 @@
       {
         "No.": 15,
         "Source task": "T-008",
-        "Functional location": "KCC-CON-CRU-CV05",
+        "Functional location": "APEX-CON-CRU-CV05",
         "Checkpoint": "Belt scraper condition and adjustment",
         "Method": "Visual",
         "Acceptance criteria": "Blade in contact, wear within limit",

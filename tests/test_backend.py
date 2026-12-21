@@ -39,7 +39,7 @@ class SqliteApiTests(unittest.TestCase):
         os.environ.pop("BLOB_READ_WRITE_TOKEN", None)
         os.environ.pop("VERCEL", None)
         os.environ["ORS_DATA_DIR"] = self.tmp.name
-        os.environ["ORS_ADMIN_PASSWORD"] = "KCC-Admin-2026"
+        os.environ["ORS_ADMIN_PASSWORD"] = "Apex-Admin-2026"
         self.ors = _reload_stack()
         self.client = self.ors.app.test_client()
 
@@ -47,7 +47,7 @@ class SqliteApiTests(unittest.TestCase):
         self.tmp.cleanup()
 
     def _login(self):
-        res = self.client.post("/api/auth/login", json={"username": "Admin", "password": "KCC-Admin-2026"})
+        res = self.client.post("/api/auth/login", json={"username": "Admin", "password": "Apex-Admin-2026"})
         self.assertEqual(res.status_code, 200, res.get_data(as_text=True))
         token = res.get_json().get("token") or res.get_json().get("session")
         if not token:
@@ -106,7 +106,7 @@ class BlobMockTests(unittest.TestCase):
         os.environ.pop("DATABASE_URL_UNPOOLED", None)
         os.environ["ORS_DATA_DIR"] = self.tmp.name
         os.environ["BLOB_READ_WRITE_TOKEN"] = "vercel_blob_rw_teststore_secret"
-        os.environ["ORS_ADMIN_PASSWORD"] = "KCC-Admin-2026"
+        os.environ["ORS_ADMIN_PASSWORD"] = "Apex-Admin-2026"
         self.store: dict[str, bytes] = {}
         self.ors = _reload_stack()
         import storage
@@ -143,7 +143,7 @@ class BlobMockTests(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_blob_upload_download_delete(self):
-        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "KCC-Admin-2026"})
+        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "Apex-Admin-2026"})
         self.assertEqual(login.status_code, 200, login.get_data(as_text=True))
         token = login.get_json().get("token")
         headers = {"X-Session": token} if token else {}
@@ -229,7 +229,7 @@ class BackupRestoreTmpTests(unittest.TestCase):
         import projects as proj
         import runtime
 
-        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "KCC-Admin-2026"})
+        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "Apex-Admin-2026"})
         token = login.get_json().get("token")
         headers = {"X-Session": token} if token else {}
         created = self.client.post("/api/projects", headers=headers, json={"name": "Bak", "code": "BAK-1", "seed": "empty"})
@@ -293,7 +293,7 @@ class PostgresTests(unittest.TestCase):
         os.environ["DATABASE_URL_UNPOOLED"] = self.url
         os.environ.pop("BLOB_READ_WRITE_TOKEN", None)
         os.environ.pop("VERCEL", None)
-        os.environ["ORS_ADMIN_PASSWORD"] = "KCC-Admin-2026"
+        os.environ["ORS_ADMIN_PASSWORD"] = "Apex-Admin-2026"
         self.ors = _reload_stack()
         self.client = self.ors.app.test_client()
 
@@ -310,7 +310,7 @@ class PostgresTests(unittest.TestCase):
     def test_set_local_search_path_and_project_isolation(self):
         import db as db_layer
 
-        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "KCC-Admin-2026"})
+        login = self.client.post("/api/auth/login", json={"username": "Admin", "password": "Apex-Admin-2026"})
         self.assertEqual(login.status_code, 200, login.get_data(as_text=True))
         token = login.get_json().get("token")
         headers = {"X-Session": token} if token else {}
